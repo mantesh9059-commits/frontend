@@ -1,0 +1,129 @@
+/* ===== LOGIN PAGE BACKGROUND ===== */
+.login-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(-45deg, #667eea, #764ba2, #6dd5ed, #2193b0);
+  background-size: 400% 400%;
+  animation: gradientMove 12s ease infinite;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* Animated gradient */
+@keyframes gradientMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* ===== LOGIN CARD (GLASS STYLE) ===== */
+.login-card {
+  width: 380px;
+  padding: 40px 35px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  animation: fadeIn 0.8s ease;
+}
+
+/* Smooth fade animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ===== TITLE ===== */
+.login-title {
+  text-align: center;
+  font-weight: 700;
+  font-size: 24px;
+  color: #ffffff;
+  letter-spacing: 1px;
+}
+
+/* ===== INPUT FIELDS ===== */
+.login-input {
+  padding: 14px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  background: rgba(255, 255, 255, 0.2);
+  color: #fff;
+  outline: none;
+  transition: 0.3s ease;
+}
+
+.login-input::placeholder {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.login-input:focus {
+  border: 1px solid #ffffff;
+  box-shadow: 0 0 12px rgba(255, 255, 255, 0.6);
+  background: rgba(255, 255, 255, 0.3);
+}
+
+/* ===== BUTTON ===== */
+.login-button {
+  padding: 14px;
+  border: none;
+  border-radius: 30px;
+  background: linear-gradient(135deg, #ff6ec4, #7873f5);
+  color: #fff;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.4s ease;
+  box-shadow: 0 6px 20px rgba(120, 115, 245, 0.6);
+}
+
+.login-button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 30px rgba(255, 110, 196, 0.8);
+}
+
+/* ===== SUCCESS MESSAGE ===== */
+.login-success {
+  color: #065f46;
+  background: rgba(34, 197, 94, 0.2);
+  border: 1px solid #22c55e;
+  padding: 10px;
+  border-radius: 10px;
+  text-align: center;
+  font-weight: 500;
+}
+
+/* ===== ERROR MESSAGE ===== */
+.login-error {
+  color: #7f1d1d;
+  background: rgba(239, 68, 68, 0.2);
+  border: 1px solid #ef4444;
+  padding: 10px;
+  border-radius: 10px;
+  text-align: center;
+  font-weight: 500;
+}
+
+/* ===== SWITCH TEXT ===== */
+.login-switch-text {
+  text-align: center;
+  color: #ffffff;
+  font-size: 14px;
+}
+
+.login-switch-link {
+  color: #ffdd57;
+  cursor: pointer;
+  font-weight: 700;
+  transition: 0.3s;
+}
+
+.login-switch-link:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
